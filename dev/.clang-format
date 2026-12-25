@@ -1,0 +1,242 @@
+AlignAfterOpenBracket: Align
+
+AlignArrayOfStructures: Left
+
+AlignConsecutiveAssignments:
+  AcrossComments: true
+  AcrossEmptyLines: false
+  AlignCompound: false
+  Enabled: true
+  PadOperators: true
+
+AlignConsecutiveBitFields:
+  AcrossComments: true
+  AcrossEmptyLines: false
+  Enabled: true
+
+AlignConsecutiveDeclarations:
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: true
+  Enabled: true
+
+AlignConsecutiveMacros: AcrossComments
+
+AlignConsecutiveShortCaseStatements:
+  AcrossEmptyLines: false
+  AlignCaseArrows: true
+  AlignCaseColons: true
+  Enabled: true
+
+AlignOperands: Align
+
+AlignTrailingComments: Always
+
+AllowAllArgumentsOnNextLine: false
+
+AllowAllParametersOfDeclarationOnNextLine: false
+
+AllowShortBlocksOnASingleLine: Empty
+
+AllowShortCaseExpressionOnASingleLine: true
+
+AllowShortCaseLabelsOnASingleLine: true
+
+AllowShortFunctionsOnASingleLine: None
+
+AllowShortIfStatementsOnASingleLine: false
+
+AllowShortLambdasOnASingleLine: All
+
+AllowShortLoopsOnASingleLine: true
+
+AllowShortNamespacesOnASingleLine: true
+
+AlwaysBreakBeforeMultilineStrings: false
+
+BasedOnStyle: LLVM
+
+BinPackArguments: false
+
+BinPackLongBracedList: false
+
+BinPackParameters: OnePerLine
+
+BitFieldColonSpacing: Both
+
+BreakAdjacentStringLiterals: true
+
+BreakAfterAttributes: Never
+
+BreakAfterReturnType: Automatic
+
+BreakBeforeBinaryOperators: None
+
+BreakBeforeBraces: Attach
+
+BreakBeforeConceptDeclarations: Never
+
+BreakBeforeInlineASMColon: Always
+
+BreakBeforeTemplateCloser: true
+
+BreakBeforeTernaryOperators: true
+
+BreakBinaryOperations: Never
+
+BreakFunctionDefinitionParameters: false
+
+BreakStringLiterals: true
+
+BreakTemplateDeclarations: Yes
+
+ColumnLimit: 110
+
+CompactNamespaces: false
+
+ConstructorInitializerIndentWidth: 2
+
+ContinuationIndentWidth: 2
+
+Cpp11BracedListStyle: true
+
+DerivePointerAlignment: false
+
+EmptyLineAfterAccessModifier: Never
+
+EmptyLineBeforeAccessModifier: Always
+
+EnumTrailingComma: Remove
+
+FixNamespaceComments: true
+
+IncludeBlocks: Merge
+
+IndentAccessModifiers: false
+
+IndentCaseBlocks: false
+
+IndentCaseLabels: true
+
+IndentExportBlock: true
+
+IndentExternBlock: Indent
+
+IndentGotoLabels: true
+
+IndentPPDirectives: BeforeHash
+
+IndentWidth: 2
+
+IndentWrappedFunctionNames: true
+
+InsertBraces: false
+
+IntegerLiteralSeparator:
+  Binary: 0
+  Decimal: 3
+  Hex: -1
+
+KeepEmptyLines:
+  AtEndOfFile: true
+  AtStartOfBlock: false
+  AtStartOfFile: false
+
+KeepFormFeed: false
+
+LambdaBodyIndentation: Signature
+
+Language: Cpp
+
+LineEnding: LF
+
+MainIncludeChar: Quote
+
+MaxEmptyLinesToKeep: 1
+
+NamespaceIndentation: All
+
+NumericLiteralCase:
+  ExponentLetter: Lower
+  HexDigit: Lower
+  Prefix: Lower
+  Suffix: Lower
+
+PackConstructorInitializers: NextLine
+
+PenaltyReturnTypeOnItsOwnLine: 0
+
+PointerAlignment: Left
+
+PPIndentWidth: 2
+
+QualifierAlignment: Leave
+
+ReferenceAlignment: Right
+
+ReflowComments: Always
+
+RemoveEmptyLinesInUnwrappedLines: true
+
+RemoveParentheses: Leave
+
+RemoveSemicolon: false
+
+RequiresClausePosition: WithPreceding
+
+RequiresExpressionIndentation: OuterScope
+
+SeparateDefinitionBlocks: Always
+
+ShortNamespaceLines: 3
+
+SkipMacroDefinitionBody: true
+
+SortIncludes: true
+
+SortUsingDeclarations: LexicographicNumeric
+
+SpaceAfterCStyleCast: false
+
+SpaceAfterLogicalNot: false
+
+SpaceAfterOperatorKeyword: false
+
+SpaceAfterTemplateKeyword: true
+
+SpaceBeforeAssignmentOperators: true
+
+SpaceBeforeCaseColon: true
+
+SpaceBeforeCpp11BracedList: true
+
+SpaceBeforeCtorInitializerColon: false
+
+SpaceBeforeInheritanceColon: true
+
+SpaceBeforeParens: ControlStatements
+
+SpaceBeforeRangeBasedForLoopColon: true
+
+SpaceBeforeSquareBrackets: false
+
+SpacesBeforeTrailingComments: 2
+
+SpacesInAngles: Never
+
+SpacesInContainerLiterals: false
+
+SpacesInLineCommentPrefix:
+  Maximum: 1
+  Minimum: 1
+
+SpacesInParens: Never
+
+SpacesInSquareBrackets: false
+
+Standard: c++17
+
+TabWidth: 2
+
+UseTab: Never
+
+WrapNamespaceBodyWithEmptyLines: Never
